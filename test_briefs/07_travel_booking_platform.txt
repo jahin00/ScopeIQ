@@ -1,0 +1,7 @@
+Project brief — Tour booking platform (Bangladesh eco tours)
+
+We organise group tours to Sajek, Saint Martin and the Sundarbans. Bookings happen through Facebook and phone; payment confirmation is chaotic and customers keep asking for updates.
+
+We want a website where visitors browse tour packages, check available dates, book seats, and pay a booking advance online through SSLCommerz/bKash. Customers get accounts to see their bookings and receive email and SMS notifications. Admin dashboard for our team to manage tours, bookings and payments, with monthly reports.
+
+We also want a blog for travel stories and SEO. An AI chatbot for common questions would be great. Budget: BDT 500,000. Timeline: within 14 weeks, before the winter season. We will provide tour content and photos. Decision maker: the owner. KPI: online bookings share and repeat customers.

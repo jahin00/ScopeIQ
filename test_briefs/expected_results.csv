@@ -1,0 +1,11 @@
+file,industry_detected,completeness_pct,features,must_features,missing_details,risks,likely_days,likely_weeks,likely_cost_bdt
+01_ecommerce_fashion_store.txt,E-commerce / retail,80.0,6,4,3,1,50.7,3.5,405600
+02_education_lms.md,Education,80.0,7,3,3,1,57.5,4.0,460000
+03_fintech_wallet_thin.txt,Finance / fintech,33.3,3,2,10,4,55.4,4.0,443200
+04_logistics_courier.txt,Logistics / delivery,66.7,9,4,5,2,82.9,6.0,663200
+05_real_estate_portal.txt,Real estate,33.3,6,2,10,2,55.4,4.0,443200
+06_restaurant_food_delivery.md,Food / restaurant,60.0,9,4,6,3,74.1,5.0,592800
+07_travel_booking_platform.txt,Travel / hospitality,53.3,9,4,7,2,90.0,6.0,720000
+08_saas_hr_attendance.txt,General / SaaS,73.3,4,1,4,0,32.1,2.5,256800
+09_vague_one_liner.txt,General / SaaS,20.0,0,0,12,2,0.0,0.0,0
+10_hotel_booking_complete.md,Travel / hospitality,93.3,10,5,1,0,80.9,5.5,647200

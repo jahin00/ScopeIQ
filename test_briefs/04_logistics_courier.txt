@@ -1,0 +1,15 @@
+Brief: Courier booking portal for SwiftParcel
+
+We are a courier company in Chattogram. Merchants currently book parcels by phone and we write everything in Excel. The problem is wrong addresses, lost parcels and no tracking for customers.
+
+Goal: a web platform where merchants register and login, book parcel pickups, print labels, and customers can track parcels by tracking number on a map. Merchants should see their delivery reports and payment statements.
+
+Features:
+- Merchant accounts and role-based access for our staff and riders
+- Parcel booking with pickup scheduling
+- Live tracking with maps and SMS notifications at each step
+- Admin dashboard to manage bookings, riders and areas
+- Reports: daily deliveries, failed deliveries, merchant-wise volume
+- Integrate with our existing CRM system through API
+
+Budget around BDT 600,000. Timeline within 10 weeks. Our operations manager will approve. We will provide the merchant data and content. Hosting should be cloud based. Success measured by on-time delivery rate and merchant signups.

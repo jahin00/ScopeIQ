@@ -1,0 +1,1 @@
+Hi, we want to build a mobile wallet app like bKash but for freelancers. Users can sign up, add money, send money to each other and pay bills. It should be very fast and secure and world-class. Android and iOS both. We need it in 4 weeks, budget is small. Please send proposal ASAP etc.

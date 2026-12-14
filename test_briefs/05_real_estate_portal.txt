@@ -1,0 +1,5 @@
+We are a real estate agency in Dhaka (Uttara). We want a property listing website like the big portals.
+
+Visitors can browse properties, search by area, budget and number of bedrooms, and view property details with photos and location on map. Interested buyers should be able to book a visit/appointment with our agent. Agents get profiles. Our admin team will manage listings from a dashboard and see enquiry reports.
+
+Design should be modern, premium and user-friendly etc. No fixed budget yet — give us options. Launch timeline is flexible, maybe 3 months. Contact person is our sales manager.

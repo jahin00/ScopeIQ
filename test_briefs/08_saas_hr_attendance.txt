@@ -1,0 +1,7 @@
+Product idea: HR and attendance software for small factories (SaaS)
+
+Many small factories near Gazipur still use paper attendance registers. The problem: payroll errors every month and no visibility for owners who live abroad.
+
+We want to build a subscription web app: factory admins register their company, add employees, record attendance (with a simple check-in system), generate monthly payroll reports and export to Excel. Owners get a dashboard with analytics. Different roles: owner, HR manager, employee (view only).
+
+We plan to charge factories a monthly fee. Need multi-language support (Bangla first). Integration with fingerprint devices later through API. Please plan the full solution with features, user flows and scope. Budget is BDT 800,000 for version 1. Timeline within 16 weeks. We are the founders and will approve weekly. Success measured by paying factories onboard and churn rate. Hosting on AWS. Maintenance and support will be part of the subscription.
