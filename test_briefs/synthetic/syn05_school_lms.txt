@@ -1,0 +1,11 @@
+School learning platform (synthetic brief)
+
+Our objective is to increase course completion by 20%. Currently students miss class notices sent over WhatsApp and attendance is manual. Users: 3,000 students, 60 teachers and school admin.
+
+Features:
+- student login and profiles
+- course catalogue and lessons
+- pay course fees online
+- teacher dashboard and reports
+
+Platforms: web app and Android. Budget of USD 12,000. Launch within 14 weeks. Integrations: Stripe payment gateway and SMS API for reminders. We will provide lesson videos and existing student data. KPI: completion rate, target of 70%. The head of school will approve each phase. We have a logo and school colours. Hosting on a cloud server. Maintenance support plan with SLA after launch. Look at Coursera for inspiration.

@@ -1,0 +1,3 @@
+(Synthetic brief.)
+
+Software for small shops to track stock and sales. The owner and staff use it on a phone. Should have a products list, orders, reports and low-stock alerts. The price should be affordable for shops. We can start next month. Competitors are local POS software.

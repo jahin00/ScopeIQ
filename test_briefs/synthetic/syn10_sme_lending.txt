@@ -1,0 +1,3 @@
+SME lending platform (synthetic brief)
+
+Businesses apply for loans online, upload documents, and our team reviews and approves applications. Need credit scoring integration and management reports. Investment envelope is BDT 30 lakh. Launch by June.

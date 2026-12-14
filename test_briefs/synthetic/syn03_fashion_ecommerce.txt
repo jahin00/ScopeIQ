@@ -1,0 +1,11 @@
+Fashion store online shop (synthetic brief)
+
+Our goal is to increase online sales by 40% this year. Currently orders come through our Facebook page and are tracked in a spreadsheet, and we are losing track of orders. We have around 15,000 customers.
+
+Features:
+- product catalogue with search and filter
+- shopping cart and checkout
+- customer login and accounts
+- admin dashboard to manage orders
+
+Platform: website only, responsive on mobile. Budget of BDT 900,000. Launch by November. Integrations: bKash and Nagad payment gateway, courier API for delivery. We have the content: product photos, descriptions and prices are ready. Success measured by conversion rate; KPI target of 3% conversion. The founder will approve designs. Brand guidelines and Figma designs are ready. We own the domain; hosting to arrange.

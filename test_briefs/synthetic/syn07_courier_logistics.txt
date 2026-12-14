@@ -1,0 +1,11 @@
+Courier booking and tracking (synthetic brief)
+
+Our goal is to cut failed deliveries by 30%. Currently dispatchers phone riders and update a spreadsheet every day, and parcels get lost. Users: 40 riders, 300 merchants and our admin users in operations.
+
+Features:
+- merchant login and parcel booking
+- search and tracking of parcels on a map
+- SMS notifications to receivers
+- admin dashboard and reports
+
+Platforms: website and Android app for riders. Budget of BDT 2,500,000. Deadline is 1 March for the pilot. Integrations: Google Maps and SMS API. We will provide existing merchant data. KPI: on-time delivery rate, target of 95%. The operations manager will approve the design. Hosting on AWS. Maintenance contract and support plan required. Other couriers in Dhaka already offer tracking.

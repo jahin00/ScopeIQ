@@ -1,0 +1,12 @@
+Clinic appointment platform (synthetic brief)
+
+We aim to lift completed appointments by 25% in the first year. Currently bookings are taken over the phone and written in a register, and mistakes happen every week. Our users are about 8,000 patients, 40 doctors and the reception admin team.
+
+Features needed:
+- register and login for patients
+- book a doctor visit by date and time
+- pay online for the visit
+- admin dashboard for reception
+- reports on daily appointments
+
+Platforms: website and Android app. Budget of BDT 1,800,000 is approved. Launch within 10 weeks. Integrations: bKash payment gateway and SMS reminders. We will provide doctor photos, service descriptions and existing patient appointment records in Excel. We will track the completed-appointment rate; target 75% within six months. The clinic director signs off each stage. We have a logo. Host on AWS; we own the domain. Support arrangement after go-live to be discussed. Competitor reference: similar to the Doctorola app - study its appointment flow, not its pricing.

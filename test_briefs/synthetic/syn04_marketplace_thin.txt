@@ -1,0 +1,3 @@
+(Synthetic brief.)
+
+We need a marketplace website where sellers list products and buyers order. Must have login, search, cart and payment. Budget around 5 lakh taka. Need launch soon. Please quote.

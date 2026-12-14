@@ -1,0 +1,11 @@
+HR attendance software (synthetic brief)
+
+Our goal is to reduce payroll processing time by 35%. Currently HR maintains attendance in a spreadsheet manually every month. Users: 500 staff across 12 client companies, plus HR admin users.
+
+Features:
+- login with role-based access
+- attendance dashboard for HR
+- reports for payroll export
+- notifications for leave approvals
+
+Platform: web app. Budget of BDT 12 lakh. Launch within 12 weeks. Integrations: SMS API for alerts. We will provide the data template and existing employee records. Success measured by payroll cycle time. Our contact person in HR coordinates feedback. We have a logo. Cloud hosting is fine. Support after launch is expected.

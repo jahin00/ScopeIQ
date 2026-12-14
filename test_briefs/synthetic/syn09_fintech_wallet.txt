@@ -1,0 +1,11 @@
+Mobile wallet platform (synthetic brief)
+
+Our goal is to grow active wallets by 50% in year one. Currently agents keep a manual register and reconciliation takes too long every week. Users: 100,000 customers, agents and admin staff.
+
+Features:
+- register and login with phone verification
+- pay bills and transfer money online
+- notifications for every transaction
+- admin dashboard and reports
+
+Platforms: iOS, Android and website. Budget of BDT 50 lakh. Launch within 20 weeks. Integrations: SMS API and payment gateway. We will provide existing customer records for migration review. KPI: monthly active wallets, target of 60,000. The founder is the decision maker. Figma designs and brand guidelines are ready. Hosting on AWS cloud. Support contract with SLA. Competitor reference: similar to the bKash app - study onboarding only.

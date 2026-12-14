@@ -1,0 +1,3 @@
+(Synthetic brief.)
+
+Internal tool for our warehouse team to manage inventory. Staff login, scan items, see stock reports. Must integrate with our existing ERP. Budget approved but the amount is confidential. Go live in 8 weeks.
