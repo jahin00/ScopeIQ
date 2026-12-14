@@ -1,0 +1,28 @@
+Subject: Website and app for our home nursing service — need proposal ASAP
+
+Hello,
+
+We run a home healthcare service in Dhaka. Currently everything is managed over phone calls and notebooks, and we are losing track of bookings. Patients and their families call us, we write the details in a register, then we phone caregivers one by one to find someone available. It is slow and mistakes happen every week.
+
+We want a proper website and mobile app, something modern and user-friendly, like Pathao but for home care. Our goal is to grow the service across Dhaka this year and take bookings online instead of by phone.
+
+What we need:
+
+- Families should be able to register and login, then book a caregiver or nurse for home visits — choose the service, date and time, and their address
+- Caregiver profiles with photo, experience, services they offer and their rates, so families can choose
+- Search and filter caregivers by area, service and price
+- Payment online through bKash and cards, and also cash after the service
+- SMS notifications and reminders for bookings, for both the family and the caregiver
+- Families can give ratings and reviews after the visit is completed
+- An admin dashboard for our operations team to manage bookings, caregivers, payments and see reports — how many bookings per day, which areas are busiest, etc.
+- The app should be on iOS and Android, and the website should work on mobile also
+- Everything should be fast and simple and easy, best quality
+
+Our caregivers are mostly working from their phones. Our office team is small (4 people) and the manager will approve the designs.
+
+We need this launched within 6 weeks because we have a partnership discussion with a hospital in March and we want to show them the platform. Budget should be reasonable cost, we will discuss after seeing the proposal.
+
+Please send us a proposal with features, cost and time estimate as soon as possible.
+
+Thanks,
+HomeCare BD (sample client)
